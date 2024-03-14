@@ -24,7 +24,7 @@ We hebben van de opdrachtgever een stijlgids ontvangen die wij kunnen gebruiken 
 
 # User story
 
-Tijdens deze sprint werk ik aan de volgende user story: `Als lezer wil ik via mijn mobiel, tablet en laptop gebruik kunnen maken van de website, zodat ik overal en ten alle tijden goed kan lezen.`
+Tijdens deze sprint heb ik ervoor gekozen om mij te focussen op de volgende user story: `Als lezer wil ik via mijn mobiel, tablet en laptop gebruik kunnen maken van de website, zodat ik overal en ten alle tijden goed kan lezen.`
 
 Maar er zijn veel meer user stories gegeven:
 
