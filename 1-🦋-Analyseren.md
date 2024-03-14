@@ -25,3 +25,14 @@ We hebben van de opdrachtgever een stijlgids ontvangen die wij kunnen gebruiken 
 # User story
 
 Tijdens deze sprint werk ik aan de volgende user story: `Als lezer wil ik via mijn mobiel, tablet en laptop gebruik kunnen maken van de website, zodat ik overal en ten alle tijden goed kan lezen.`
+
+Maar er zijn veel meer user stories gegeven:
+
+* `Als lezer wil ik het laatste artikel uitgelicht zien, zodat ik in een oogopslag kan weten of ik het al heb gelezen.`
+* `Als lezer wil ik via mijn mobiel, tablet, en website gebruik kunnen maken van de website, zodat ik overal en ten alle tijden goed kan lezen.` (Dit punt en dat over de verschillende browsers zijn eigenlijk meer technische eisen.)
+* `Als lezer wil ik een overzicht hebben van de laatste artikelen in de verschillende katernen (categorieën), zodat ik weet wat Red Pers allemaal publiceert.`
+* `Als potentieel werkgever wil ik direct kunnen zien wie een artikel geschreven heeft, zodat ik goede auteurs kan herkennen.`
+* `Als potentieel werkgever wil ik een overzicht van de artikelen van een auteur kunnen zien, zodat ik het volledige werk van een auteur kan beoordelen.`
+* `Idem ditto met de twee hierboven voor eindredacteuren (maar die functionaliteit is nog niet ingebouwd in de website, dus dat staat nog niet goed in de metadata).`
+* `Als lezer wil ik makkelijk kunnen doneren, zodat Red Pers prachtige artikelen kan blijven publiceren.`
+* `Als lezer wil ik herinnerd worden aan de nieuwsbrief, zodat ik niet vergeet om me daarvoor aan te melden.`
