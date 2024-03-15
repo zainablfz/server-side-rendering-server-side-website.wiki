@@ -1,6 +1,6 @@
 # Briefing & Debriefing
 
-Op maandag 4 maart hebben wij samen met Anna en ... een briefing gehad over de website van Red Pers. Tijdens deze briefing zijn er aantekeningen gemaakt en vragen gesteld over de opdracht. Hierna hebben wij een debriefing gestuurd om te checken of alles klopt omtrent de opdracht. 
+Op maandag 4 maart hebben wij samen met Anna en Loïs een briefing gehad over de website van Red Pers. Tijdens deze briefing zijn er aantekeningen gemaakt en vragen gesteld over de opdracht. Hierna hebben wij een debriefing gestuurd om te checken of alles klopt omtrent de opdracht. 
 
 <img width="475" alt="Scherm­afbeelding 2024-03-13 om 14 12 10" src="https://github.com/zainablfz/server-side-rendering-server-side-website/assets/144009548/fb8766cb-0211-4615-9bcf-8c33238002a8">
 
